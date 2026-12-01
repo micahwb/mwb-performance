@@ -56,9 +56,9 @@ export default function Home() {
               initial={{ opacity: 0, y: 24 }} animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.7, delay: 0.12, ease: [0.22, 1, 0.36, 1] }}
             >
-              1:1 online coaching for beginners building confidence - and lifters who want
-              real accountability. Custom programs, weekly check-ins and a coach in your
-              DMs, anywhere in NZ.
+              Coaching built around you. Online anywhere in NZ or in person at Les Mills
+              Christchurch. Custom programs, weekly check-ins and a coach in your DMs, for
+              beginners building confidence and lifters who want real accountability.
             </motion.p>
             <motion.div className="goal-row" role="tablist" aria-label="Pick your goal"
               initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 0.3 }}
