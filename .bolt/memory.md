@@ -2,12 +2,13 @@
 
 ## Product intent & audience
 
-- Appears to be a personal/professional coaching website with a homepage hero section.
-- Audience: visitors seeking coaching services.
+- Personal/professional coaching website, likely personal training (PT) focused.
+- Audience: visitors seeking PT/coaching services.
 
 ## Brand personality & voice
 
 - Homepage copy is important to the owner and should be preserved exactly when making visual changes.
+- Qualification credentials are emphasized; owner wants specific labels reflected precisely (e.g., "PT L4 & L5 QUALIFIED").
 
 ## Visual design & UX direction
 
@@ -20,6 +21,7 @@
 - Framework: Vite + React.
 - Production build is run and verified after visual changes (`vite build`).
 - Image-only swaps should not alter adjacent copy or layout.
+- Qualification text was updated from "L4 qualified" to "PT L4 & L5 QUALIFIED" across visible labels.
 
 ## Open questions & assumptions
 

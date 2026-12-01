@@ -80,7 +80,7 @@ export default function Home() {
               initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 0.4 }}
             >
               <span className="live"><i className="livedot" />Accepting clients</span>
-              <span><b>L4</b> qualified</span>
+              <span><b>PT L4 &amp; L5</b> QUALIFIED</span>
               <span><b>Online</b> · NZ-wide</span>
               <span><b>In-person</b> · Christchurch</span>
             </motion.div>
